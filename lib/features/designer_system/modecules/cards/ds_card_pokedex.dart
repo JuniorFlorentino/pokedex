@@ -20,6 +20,7 @@ class DsCardPokedex extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DsCard(
+      borderColor: DsColors.tertiary.withValues(alpha: 0.15),
       content: Column(
         children: [
           Image.network(image, width: 80),

@@ -26,7 +26,7 @@ class _HomePageState extends State<HomePage> {
     return BlocProvider<HomeCubit>.value(
       value: Modular.get<HomeCubit>(),
       child: Scaffold(
-        backgroundColor: DsColors.gray,
+        backgroundColor: DsColors.background,
         body: CustomScrollView(
           physics: const BouncingScrollPhysics(),
           slivers: [
