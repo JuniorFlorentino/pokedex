@@ -6,6 +6,7 @@ import '../../../designer_system/modecules/modecules.dart';
 import '../../../designer_system/tokens/colors.dart';
 import '../../../designer_system/tokens/typhograpy.dart';
 import '../controller/home_controller.dart';
+import 'detail_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -95,6 +96,15 @@ class _HomePageState extends State<HomePage> {
                             name: pokemon?.name ?? '-',
                             subTitle: pokemon?.num ?? '',
                             image: pokemon?.img ?? '',
+                            onTap: pokemon != null
+                                ? () {
+                                    showDialog<void>(
+                                      context: context,
+                                      builder: (context) =>
+                                          DetailPage(pokemon: pokemon),
+                                    );
+                                  }
+                                : null,
                           );
                         }).toList(),
                       ),
