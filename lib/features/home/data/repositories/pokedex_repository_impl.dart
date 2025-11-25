@@ -8,7 +8,7 @@ class PokedexRepositoryImpl implements PokedexRepository {
   PokedexRepositoryImpl({required this.datasource});
 
   @override
-  Future<List<PokedexEntity>> getPokedex() async {
+  Future<List<PokedexEntity?>> getPokedex() async {
     try {
       final response = await datasource.getPokedex();
       return response;

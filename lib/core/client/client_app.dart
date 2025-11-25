@@ -14,22 +14,22 @@ class ClientAppImpl implements ClientApp {
   ClientAppImpl({required this.dio});
 
   @override
-  Future<dynamic> get(String url, {Map<String, dynamic>? queryParameters}) async {
+  Future<Response> get(String url, {Map<String, dynamic>? queryParameters}) async {
     return await dio.get(url, queryParameters: queryParameters);
   }
 
   @override
-  Future<dynamic> post(String url, {Map<String, dynamic>? body}) async {
+  Future<Response> post(String url, {Map<String, dynamic>? body}) async {
     return await dio.post(url, data: body);
   }
 
   @override
-  Future<dynamic> put(String url, {Map<String, dynamic>? body}) async {
+  Future<Response> put(String url, {Map<String, dynamic>? body}) async {
     return await dio.put(url, data: body);
   }
 
   @override
-  Future<dynamic> delete(String url, {Map<String, dynamic>? body}) async {
+  Future<Response> delete(String url, {Map<String, dynamic>? body}) async {
     return await dio.delete(url, data: body);
   }
 }

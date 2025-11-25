@@ -1,0 +1,60 @@
+import 'package:flutter/material.dart';
+
+import '../../atomics/cards/ds_card.dart';
+import '../../tokens/colors.dart';
+import '../../tokens/font_sizes.dart';
+import '../../tokens/font_weight.dart';
+import '../../tokens/typhograpy.dart';
+
+class DsCardPokedex extends StatelessWidget {
+  final String name;
+  final String image;
+  final String subTitle;
+  const DsCardPokedex({
+    required this.name,
+    required this.image,
+    required this.subTitle,
+    super.key,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return DsCard(
+      borderColor: DsColors.tertiary.withValues(alpha: 0.15),
+      content: Column(
+        children: [
+          Image.network(image, width: 80),
+          Text(
+            name,
+            style: DsTypography.title.copyWith(
+              fontWeight: DsFontWeights.bold,
+              color: DsColors.tertiary,
+              fontSize: DsFontSizes.mediumLarge,
+            ),
+          ),
+          Text(
+            name,
+            style: DsTypography.title.copyWith(
+              color: DsColors.gray,
+              fontSize: DsFontSizes.smallMedium,
+            ),
+          ),
+          Text(
+            '#$subTitle',
+            style: DsTypography.title.copyWith(
+              color: DsColors.gray,
+              fontSize: DsFontSizes.smallMedium,
+            ),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: IconButton(
+              onPressed: () {},
+              icon: const Icon(Icons.add_circle_outline),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
