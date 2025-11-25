@@ -13,7 +13,7 @@ class DsGridView extends StatelessWidget {
         crossAxisCount: crossAxisCount,
         mainAxisSpacing: 16,
         crossAxisSpacing: 16,
-        childAspectRatio: 1,
+        childAspectRatio: 0.9,
       ),
       itemBuilder: (context, index) {
         return children[index];

@@ -5,7 +5,7 @@ class DsCard extends StatelessWidget {
   final Widget? content;
   final double height;
   final double width;
-  const DsCard({super.key, this.content, this.height = 182, this.width = 156});
+  const DsCard({super.key, this.content, this.height = 182, this.width = 144});
 
   @override
   Widget build(BuildContext context) {
