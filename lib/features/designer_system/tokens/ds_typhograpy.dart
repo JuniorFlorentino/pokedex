@@ -1,7 +1,8 @@
 import 'package:flutter/rendering.dart';
-import 'package:pokedex/features/designer_system/tokens/colors.dart';
-import 'package:pokedex/features/designer_system/tokens/font_sizes.dart';
-import 'package:pokedex/features/designer_system/tokens/font_weight.dart';
+
+import 'ds_colors.dart';
+import 'ds_sizes.dart';
+import 'ds_weight.dart';
 
 class DsTypography {
   static const TextStyle title = TextStyle(
@@ -33,5 +34,4 @@ class DsTypography {
     fontWeight: DsFontWeights.regular,
     color: DsColors.primary,
   );
-
 }
