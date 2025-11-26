@@ -3,8 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_modular/flutter_modular.dart';
 
 import '../../../designer_system/modecules/modecules.dart';
-import '../../../designer_system/tokens/colors.dart';
-import '../../../designer_system/tokens/typhograpy.dart';
+import '../../../designer_system/tokens/ds_colors.dart';
+import '../../../designer_system/tokens/ds_imgs.dart';
+import '../../../designer_system/tokens/ds_typhograpy.dart';
 import '../controller/home_controller.dart';
 import 'detail_page.dart';
 
@@ -31,29 +32,50 @@ class _HomePageState extends State<HomePage> {
         body: CustomScrollView(
           physics: const BouncingScrollPhysics(),
           slivers: [
-            const SliverAppBar(
+            SliverAppBar(
               pinned: true,
-              backgroundColor: DsColors.primary,
               stretchTriggerOffset: 300.0,
-              expandedHeight: 200.0,
-              flexibleSpace: FlexibleSpaceBar(title: Text('Pokedex')),
-            ),
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: Column(
+              expandedHeight: 500.0,
+              flexibleSpace: FlexibleSpaceBar(
+                titlePadding: const EdgeInsets.symmetric(horizontal: 16),
+                title: Stack(
                   children: [
-                    Text(
-                      'Explore o incrível mundo dos Pokémon.',
-                      style: DsTypography.title.copyWith(
-                        color: DsColors.tertiary,
+                    SizedBox(
+                      height: 500,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisAlignment: MainAxisAlignment.end,
+                        children: [
+                          const Text('Pokedex', style: DsTypography.title),
+                          Image.asset(DsImgs.logo, width: 50),
+
+                          Column(
+                            children: [
+                              Text(
+                                'Explore o incrível mundo dos Pokémon.',
+                                style: DsTypography.title.copyWith(
+                                  color: DsColors.tertiary,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
                       ),
                     ),
-                    const Text(
-                      'Descubra informações detalhadas sobre seus personagens favoritos.',
-                      style: DsTypography.h2,
+                    Positioned(
+                      bottom: 0,
+                      child: Image.asset(DsImgs.koraidon, height: 200),
                     ),
                   ],
+                ),
+              ),
+            ),
+            const SliverToBoxAdapter(
+              child: Padding(
+                padding: EdgeInsets.symmetric(horizontal: 16),
+                child: Text(
+                  'Descubra informações detalhadas sobre seus personagens favoritos.',
+                  style: DsTypography.h2,
                 ),
               ),
             ),

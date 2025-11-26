@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 
 import '../../atomics/cards/ds_card.dart';
-import '../../tokens/colors.dart';
-import '../../tokens/font_sizes.dart';
-import '../../tokens/font_weight.dart';
-import '../../tokens/typhograpy.dart';
+import '../../tokens/ds_colors.dart';
+import '../../tokens/ds_sizes.dart';
+import '../../tokens/ds_typhograpy.dart';
+import '../../tokens/ds_weight.dart';
 
 class DsCardPokedex extends StatelessWidget {
   final String name;
   final String image;
   final String subTitle;
   final VoidCallback? onTap;
-  
+
   const DsCardPokedex({
     required this.name,
     required this.image,

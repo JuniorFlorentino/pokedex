@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../../../designer_system/tokens/colors.dart';
-import '../../../designer_system/tokens/font_sizes.dart';
-import '../../../designer_system/tokens/font_weight.dart';
-import '../../../designer_system/tokens/typhograpy.dart';
+import '../../../designer_system/tokens/ds_colors.dart';
+import '../../../designer_system/tokens/ds_sizes.dart';
+import '../../../designer_system/tokens/ds_typhograpy.dart';
+import '../../../designer_system/tokens/ds_weight.dart';
 import '../../domain/entities/pokedex_entity.dart';
 
 class DetailPage extends StatelessWidget {
