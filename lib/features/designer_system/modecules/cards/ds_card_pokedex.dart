@@ -10,7 +10,7 @@ class DsCardPokedex extends StatelessWidget {
   final String name;
   final String image;
   final String subTitle;
-  final VoidCallback? onTap;
+  final void Function()? onTap;
 
   const DsCardPokedex({
     required this.name,
