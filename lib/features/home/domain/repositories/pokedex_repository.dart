@@ -1,4 +1,4 @@
-import 'package:pokedex/features/home/domain/entities/pokedex_entity.dart';
+import '../entities/pokedex_entity.dart';
 
 abstract class PokedexRepository {
   Future<List<PokedexEntity?>> getPokedex();

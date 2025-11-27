@@ -1,5 +1,5 @@
-import 'package:pokedex/features/home/domain/entities/pokedex_entity.dart';
-import 'package:pokedex/features/home/domain/repositories/dokedex_repository.dart';
+import '../entities/pokedex_entity.dart';
+import '../repositories/pokedex_repository.dart';
 
 abstract class PokedexUsecase {
   Future<List<PokedexEntity?>> getPokedex();
