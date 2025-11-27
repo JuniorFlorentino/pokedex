@@ -1,6 +1,6 @@
-import 'package:pokedex/features/home/data/datasource/pokedex_datasource.dart';
-import 'package:pokedex/features/home/domain/entities/pokedex_entity.dart';
-import 'package:pokedex/features/home/domain/repositories/dokedex_repository.dart';
+import '../../domain/entities/pokedex_entity.dart';
+import '../../domain/repositories/pokedex_repository.dart';
+import '../datasource/pokedex_datasource.dart';
 
 class PokedexRepositoryImpl implements PokedexRepository {
   final PokedexDatasource datasource;
