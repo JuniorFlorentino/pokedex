@@ -6,7 +6,7 @@ import '../../../designer_system/modecules/modecules.dart';
 import '../../../designer_system/tokens/ds_colors.dart';
 import '../../../designer_system/tokens/ds_imgs.dart';
 import '../../../services/analytics/analytics_channel.dart';
-import '../controller/home_controller.dart';
+import '../cubit/home_controller.dart';
 import 'detail_page.dart';
 
 class HomePage extends StatefulWidget {

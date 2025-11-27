@@ -8,7 +8,7 @@ import 'features/home/data/repositories/pokedex_repository_impl.dart';
 import 'features/home/domain/repositories/pokedex_repository.dart';
 import 'features/home/domain/usecases/pokedex_usecase.dart';
 import 'features/home/external/pokedex_datasource_impl.dart';
-import 'features/home/presentation/controller/home_cubit.dart';
+import 'features/home/presentation/cubit/home_cubit.dart';
 import 'features/home/presentation/pages/home_page.dart';
 
 class AppModule extends Module {
