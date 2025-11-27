@@ -1,6 +1,5 @@
 import 'package:dio/dio.dart';
 
-
 abstract class ClientApp {
   Future<dynamic> get(String url, {Map<String, dynamic>? queryParameters});
   Future<dynamic> post(String url, {Map<String, dynamic>? body});
@@ -14,22 +13,34 @@ class ClientAppImpl implements ClientApp {
   ClientAppImpl({required this.dio});
 
   @override
-  Future<Response> get(String url, {Map<String, dynamic>? queryParameters}) async {
+  Future<Response<dynamic>> get(
+    String url, {
+    Map<String, dynamic>? queryParameters,
+  }) async {
     return await dio.get(url, queryParameters: queryParameters);
   }
 
   @override
-  Future<Response> post(String url, {Map<String, dynamic>? body}) async {
+  Future<Response<dynamic>> post(
+    String url, {
+    Map<String, dynamic>? body,
+  }) async {
     return await dio.post(url, data: body);
   }
 
   @override
-  Future<Response> put(String url, {Map<String, dynamic>? body}) async {
+  Future<Response<dynamic>> put(
+    String url, {
+    Map<String, dynamic>? body,
+  }) async {
     return await dio.put(url, data: body);
   }
 
   @override
-  Future<Response> delete(String url, {Map<String, dynamic>? body}) async {
+  Future<Response<dynamic>> delete(
+    String url, {
+    Map<String, dynamic>? body,
+  }) async {
     return await dio.delete(url, data: body);
   }
 }
