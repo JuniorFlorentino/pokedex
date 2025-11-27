@@ -5,6 +5,7 @@ import 'package:flutter_modular/flutter_modular.dart';
 import '../../../designer_system/modecules/modecules.dart';
 import '../../../designer_system/tokens/ds_colors.dart';
 import '../../../designer_system/tokens/ds_imgs.dart';
+import '../../../services/analytics/analytics_channel.dart';
 import '../controller/home_controller.dart';
 import 'detail_page.dart';
 
@@ -276,12 +277,21 @@ class _HomePageState extends State<HomePage> {
                             subTitle: pokemon?.num ?? '',
                             image: pokemon?.img ?? '',
                             onTap: pokemon != null
-                                ? () {
-                                    showDialog<void>(
-                                      context: context,
-                                      builder: (context) =>
-                                          DetailPage(pokemon: pokemon),
+                                ? () async {
+                                    await AnalyticsChannel.logEvent(
+                                      'logEvent',
+                                      parameters: {
+                                        'pokemon_name': pokemon.name,
+                                        'pokemon_num': pokemon.num,
+                                      },
                                     );
+                                    if (context.mounted) {
+                                      showDialog<void>(
+                                        context: context,
+                                        builder: (context) =>
+                                            DetailPage(pokemon: pokemon),
+                                      );
+                                    }
                                   }
                                 : null,
                           );
